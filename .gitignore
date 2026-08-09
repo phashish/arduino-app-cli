@@ -37,3 +37,9 @@ build/
 # debian packaging files
 /debian/arduino-app-cli/home/arduino/.local/share/arduino-app-cli/examples
 /debian/arduino-app-cli/var/lib/arduino-app-cli/examples
+
+# Serena MCP rewrites this file on every session. The committed copy is
+# authoritative; local churn is hidden with `git update-index --skip-worktree`.
+# This rule only matters if the file is ever untracked — .gitignore has no
+# effect on files git already tracks.
+.serena/project.yml
